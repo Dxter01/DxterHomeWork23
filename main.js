@@ -62,19 +62,19 @@ class CalorieCalculator {
 
 class UniqueUsernames {
   constructor() {
-    // code here
+    this.username = new Set();
   }
 
   addUser(username) {
-    // code here
+    this.username.add(username);
   }
 
   exists(username) {
-    // code here
+    return this.username.has(username);
   }
 
   count() {
-    // code here
+    return this.username.size;
   }
 }
 
@@ -88,5 +88,4 @@ class UniqueUsernames {
 // console.log(`Кількість унікальних імен: ${uniqueUsernames.count()}`) // 2
 
 // Експорт для використання в тестах
-export { CalorieCalculator };
-//UniqueUsernames
+export { CalorieCalculator, UniqueUsernames };
