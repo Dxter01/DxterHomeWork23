@@ -33,7 +33,7 @@ class CalorieCalculator {
   removeProduct(productName) {
     this.products.delete(productName);
   }
-}
+=
 
 // Демонстрація використання
 //const calorieCalculator = new CalorieCalculator();
