@@ -16,11 +16,11 @@ console.log('#6. JavaScript homework example file')
 
 class CalorieCalculator {
   constructor() {
-    // code here
+    this.products = new Map()
   }
 
   addProduct() {
-    // code here
+    this.products.set('apple' 10)
   }
 
   getProductCalories(productName) {
