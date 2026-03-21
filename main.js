@@ -1,4 +1,4 @@
-console.log('#6. JavaScript homework example file')
+console.log("#6. JavaScript homework example file");
 
 /*
  * #1
@@ -16,32 +16,35 @@ console.log('#6. JavaScript homework example file')
 
 class CalorieCalculator {
   constructor() {
-    this.products = new Map()
+    this.products = new Map();
   }
 
-  addProduct() {
-    this.products.set('apple' 10)
+  addProduct(productName, calories) {
+    this.products.set(productName, calories);
   }
 
   getProductCalories(productName) {
-    // code here
+    if (this.products.has(productName)) {
+      return this.products.get(productName);
+    }
+    return "Product not found";
   }
 
   removeProduct(productName) {
-    // code here
+    this.products.delete(productName);
   }
 }
 
 // Демонстрація використання
-// const calorieCalculator = new CalorieCalculator()
-// calorieCalculator.addProduct('Apple', 52)
-// calorieCalculator.addProduct('Banana', 89)
+//const calorieCalculator = new CalorieCalculator();
+//calorieCalculator.addProduct("Apple", 52);
+//calorieCalculator.addProduct("Banana", 89);
 //
-// console.log(calorieCalculator.getProductCalories('Apple')) // 52
-// console.log(calorieCalculator.getProductCalories('Banana')) // 89
+//console.log(calorieCalculator.getProductCalories("Apple")); // 52
+//console.log(calorieCalculator.getProductCalories("Banana")); // 89
 //
-// calorieCalculator.removeProduct('Apple')
-// console.log(calorieCalculator.getProductCalories('Apple')) // Product not found
+//calorieCalculator.removeProduct("Apple");
+//console.log(calorieCalculator.getProductCalories("Apple")); // Product not found
 
 /*
  * #2
@@ -85,4 +88,5 @@ class UniqueUsernames {
 // console.log(`Кількість унікальних імен: ${uniqueUsernames.count()}`) // 2
 
 // Експорт для використання в тестах
-export { CalorieCalculator, UniqueUsernames }
+export { CalorieCalculator };
+//UniqueUsernames
